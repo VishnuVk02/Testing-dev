@@ -1,1 +1,2 @@
 from secondary
+s - i have fetch the origin(git fetch origin) and switch the branch to secondary (git switch -c secondary --track origin/secondary)
